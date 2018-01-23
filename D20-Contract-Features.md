@@ -1,16 +1,20 @@
-Name
+Name (string)
 
-Age
+Age (block number at generation)
 
-Sex
+Sex (0=F 1=M)
 
-Race
+Race (See CODES)
 
-Alignment
+Alignment (0=legal 1=neutral 2=chaotic)
 
-Experience
+Experience (starts from 0)
 
-Class
+Class (See CODES)
+
+Luck (Starts from 10)
+
+LINK (customizable)
 
 # 
 
@@ -28,4 +32,20 @@ Charisma
 
 # 
 
-Health Point
+**MODIFIERS**
+
+Strength
+
+Constitution
+
+Dexterity
+
+Intelligence
+
+Wisdom
+
+Charisma
+
+# 
+
+Health Point (Temp Variable, max is calculated from constitution and level)
