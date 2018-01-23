@@ -2,21 +2,24 @@ Name (custom at generation)
 
 LINK (customizable)
 
-# 
-
-Birth (block number at generation)
-
-Death (block number)
-
 Sex (0=F 1=M)
 
 Race (See CODES)
 
 Alignment (0=legal 1=neutral 2=chaotic)
 
+
+# 
+
+Birth (block number at generation)
+
+Death (block number)
+
+
+
 Experience (starts from 0)
 
-Class (See CODES)
+
 
 Luck (Starts from 10)
 
