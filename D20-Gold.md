@@ -4,9 +4,8 @@ D20Gold Ore is extracted from D20 Gold Mine Contract at an increasing price and 
 
 15% + 1 is in the vault of the D20 Circle DAO.
 
-5% is given to WINGS community.
-
-10% is sold during Presale at 0.0000005 ETH for 1 D20Gold Ore token.
+5% is given to WINGS community as a reward for the presale contracts, visibility, and forecasting activity.
+10% is sold during Presale at 0.0000005 ETH for 1 D20Gold Ore token, for a total amount of 200ETH controlled by creators, to be used for the Final Launch.
 
 50% (Final Sale) is hidden in the D20 Gold Mine Contract and can be extracted at a starting price of 0.000001 ETH
 
