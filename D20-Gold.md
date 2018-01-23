@@ -12,9 +12,15 @@ D20Gold Ore is extracted from D20 Gold Mine Contract at an increasing price and 
 
 Once all the D20Gold will be extracted, the total marketcap will reach 20000 ETH.
 
+# 
+
 D20 Gold Ore can be used for:
 
 Generate Players/Items/places.
+
+Repair items, containers, buildings, cities.
+
+During the first stage it will be possible to pay for resurrection, since there aren't any wizard able to trigger such high level magic, later the community may decide to reject this function/income.
 
 Buy/sell Players/items/places (by default this can be done only using D20 gold, unless someone creates a comfortable way to use alternatives, all ERC20 items,instead, can be traded without limitations).
 
