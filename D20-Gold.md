@@ -1,10 +1,10 @@
 D20Gold Ore is extracted from D20 Gold Mine Contract at an increasing price and has a total supply of 4,000,000,000 D20Gold tokens.
 
-20% is in the hands of the creators.
+20% belong to creators, and it is locked by a vesting schedule.
 
-15% + 1 is in the vault of the D20 Circle DAO.
+15% is in the vault of the D20 Circle DAO, ruled by token holders, to be used for various promotions, bounties, collateral developements, and as value stored waiting for a nice idea to be spent for.
 
-5% is given to WINGS community as a reward for the presale contracts, visibility, and forecasting activity.
+4% is given to WINGS community as a reward for the presale contracts, visibility, and forecasting activity.
 
 10% is sold during Presale at 0.0000005 ETH for 1 D20Gold Ore token, for a total amount of 200ETH controlled by creators, to be used for the Final Launch.
 
