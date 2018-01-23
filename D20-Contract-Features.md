@@ -1,4 +1,4 @@
-Name (string)
+Name (custom at generation)
 
 Age (block number at generation)
 
