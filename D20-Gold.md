@@ -1,4 +1,4 @@
-D20Gold Ore is extracted from D20 Gold Mine Contract at an increasing price and has a total supply of 4000000001 D20Gold tokens.
+D20Gold Ore is extracted from D20 Gold Mine Contract at an increasing price and has a total supply of 4,000,000,000 D20Gold tokens.
 
 20% is in the hands of the creators.
 
@@ -6,9 +6,9 @@ D20Gold Ore is extracted from D20 Gold Mine Contract at an increasing price and 
 
 5% is given to WINGS community.
 
-10% is sold during Presale at 0.00005 ETH for 1 D20Gold Ore token.
+10% is sold during Presale at 0.0000005 ETH for 1 D20Gold Ore token.
 
-50% (Final Sale) is hidden in the D20 Gold Mine Contract and can be extracted at a starting price of 0.0001 ETH
+50% (Final Sale) is hidden in the D20 Gold Mine Contract and can be extracted at a starting price of 0.000001 ETH
 
 Once all the D20Gold will be extracted, the total marketcap will reach 20000 ETH.
 
