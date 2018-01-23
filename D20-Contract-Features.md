@@ -1,6 +1,12 @@
 Name (custom at generation)
 
-Age (block number at generation)
+LINK (customizable)
+
+# 
+
+Birth (block number at generation)
+
+Death (block number)
 
 Sex (0=F 1=M)
 
@@ -13,8 +19,6 @@ Experience (starts from 0)
 Class (See CODES)
 
 Luck (Starts from 10)
-
-LINK (customizable)
 
 # 
 
@@ -32,9 +36,9 @@ Charisma
 
 # 
 
-**MODIFIERS**
+**MODIFIERS** (start at 10000 where 9999 = -1)
 
-Strength
+Strength 
 
 Constitution
 
@@ -49,3 +53,10 @@ Charisma
 # 
 
 Health Point (Temp Variable, max is calculated from constitution and level)
+
+Weight (default=0)
+
+# 
+
+Location (address)
+      
