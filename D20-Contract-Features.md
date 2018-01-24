@@ -1,41 +1,26 @@
+**Generation Variables**
+
 Name (custom at generation)
-
-LINK (customizable)
-
-Sex (0=F 1=M)
 
 Race (See CODES)
 
-Alignment (0=legal 1=neutral 2=chaotic)
+Sex (0=F 1=M)
 
+Class (See CODES)
+
+Alignment (0=legal 1=neutral 2=chaotic)
 
 # 
 
 Birth (block number at generation)
 
-Death (block number)
-
-
+Health Point (Temp Variable, max is calculated from constitution and level)
 
 Experience (starts from 0)
 
-
+Weight (default=0)
 
 Luck (Starts from 10)
-
-# 
-
-Strength
-
-Constitution
-
-Dexterity
-
-Intelligence
-
-Wisdom
-
-Charisma
 
 # 
 
@@ -55,11 +40,29 @@ Charisma
 
 # 
 
-Health Point (Temp Variable, max is calculated from constitution and level)
+Death (block number)     
 
-Weight (default=0)
+Price (default = 0 = not for sale)
+
+# 
+
+Strength
+
+Constitution
+
+Dexterity
+
+Intelligence
+
+Wisdom
+
+Charisma
 
 # 
 
 Location (address)
-      
+
+LINK (customizable)
+
+# 
+
