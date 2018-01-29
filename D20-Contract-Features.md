@@ -44,6 +44,8 @@ Death (block number)
 
 Price (default = 0 = not for sale)
 
+Hold Price (for places)
+
 # 
 
 Strength
