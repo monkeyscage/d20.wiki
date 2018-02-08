@@ -1,0 +1,2 @@
+Forgers are minters contracts ableto emit a specific token or to generate a specfic D20 contracts, and burning an amount of single/mutiple tokens.
+Forgers can lock one D20 contract into another one, or destroy them during the event.
